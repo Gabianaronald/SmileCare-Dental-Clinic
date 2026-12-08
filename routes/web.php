@@ -64,6 +64,10 @@ Route::middleware(['auth.custom', 'role:admin'])->group(function () {
         [AdminController::class, 'updateStatus']
     )->name('admin.appointments.update');
 
+    // DOWNLOAD JSON DATA
+    Route::get('/admin/export/{filename}', [AdminController::class, 'exportData'])
+        ->name('admin.export');
+
 });
 
 // LOGOUT - only logged-in users

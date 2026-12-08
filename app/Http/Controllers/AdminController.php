@@ -195,4 +195,46 @@ class AdminController extends Controller
             );
         }
     }
+
+    /**
+     * Download JSON records from the server.
+     */
+    public function exportData(string $filename)
+    {
+        $this->authorizeAdmin();
+
+        // Only these two files can be exported.
+        $allowedFiles = ['users', 'appointments'];
+
+        if (!in_array($filename, $allowedFiles, true)) {
+            abort(404);
+        }
+
+        try {
+            $data = $this->jsonStorage->readArray(
+                $filename . '.json'
+            );
+
+            return response()->streamDownload(
+                function () use ($data) {
+                    echo json_encode(
+                        $data,
+                        JSON_PRETTY_PRINT |
+                        JSON_UNESCAPED_SLASHES |
+                        JSON_THROW_ON_ERROR
+                    );
+                },
+                $filename . '.json',
+                ['Content-Type' => 'application/json']
+            );
+
+        } catch (\Throwable $e) {
+            Log::error('JSON export failed.', [
+                'filename' => $filename,
+                'exception' => $e,
+            ]);
+
+            abort(500, 'Unable to export JSON data.');
+        }
+    }
 }

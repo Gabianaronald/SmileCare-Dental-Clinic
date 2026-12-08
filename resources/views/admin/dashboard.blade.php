@@ -161,6 +161,58 @@
         </section>
 
 
+        <!-- JSON DATA EXPORT -->
+        <section class="appointment-section" style="margin-bottom: 30px;">
+
+            <div class="appointment-heading">
+
+                <div>
+                    <span class="dashboard-label">DATA BACKUP</span>
+
+                    <h2>Download JSON Records</h2>
+
+                    <p>
+                        Download your website records and save a backup
+                        on your computer.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 20px;">
+
+                <!-- DOWNLOAD USERS -->
+                <a
+                    href="{{ route('admin.export', ['filename' => 'users']) }}"
+                    style="display: inline-block; padding: 12px 20px; background: #2563eb; color: white; text-decoration: none; border-radius: 8px; font-weight: 600;"
+                >
+                    <i class="fa-solid fa-users"></i>
+                    Download Users JSON
+                </a>
+
+
+                <!-- DOWNLOAD APPOINTMENTS -->
+                <a
+                    href="{{ route('admin.export', ['filename' => 'appointments']) }}"
+                    style="display: inline-block; padding: 12px 20px; background: #0f766e; color: white; text-decoration: none; border-radius: 8px; font-weight: 600;"
+                >
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Download Appointments JSON
+                </a>
+
+            </div>
+
+
+            <p style="margin-top: 15px; font-size: 13px; color: #777;">
+                <i class="fa-solid fa-shield-halved"></i>
+                Keep downloaded backups private. Users JSON contains
+                password hashes and personal information.
+            </p>
+
+        </section>
+
+
         <!-- APPOINTMENT MANAGEMENT -->
         <section class="appointment-section">
 
