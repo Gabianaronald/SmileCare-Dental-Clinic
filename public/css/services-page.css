@@ -1,0 +1,590 @@
+
+/* =========================================
+   SMILECARE SERVICES PAGE
+========================================= */
+
+.svc-page {
+    --svc-navy: #123b5d;
+    --svc-blue: #168aad;
+    --svc-light: #eaf6fa;
+    --svc-text: #526b7b;
+
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    color: var(--svc-navy);
+    line-height: 1.6;
+}
+
+.svc-page *,
+.svc-page *::before,
+.svc-page *::after {
+    box-sizing: border-box;
+}
+
+.svc-page a {
+    text-decoration: none;
+}
+
+.svc-page button {
+    font: inherit;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.svc-header {
+    background: #ffffff;
+    box-shadow: 0 3px 18px rgba(18, 59, 93, 0.07);
+    position: relative;
+    z-index: 10;
+}
+
+.svc-navbar {
+    width: min(1200px, 92%);
+    min-height: 88px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.svc-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--svc-navy);
+    font-size: 24px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.svc-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.svc-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.svc-nav-links a {
+    color: #526b7b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.svc-nav-links a:hover,
+.svc-nav-links a.active {
+    color: var(--svc-blue);
+}
+
+.svc-nav-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.svc-nav-actions form {
+    margin: 0;
+}
+
+.svc-welcome {
+    color: var(--svc-navy);
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.svc-login-btn,
+.svc-book-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.svc-login-btn {
+    background: #ffffff;
+    color: var(--svc-navy);
+    border: 1px solid #d8e5ec;
+}
+
+.svc-login-btn:hover {
+    background: var(--svc-light);
+}
+
+.svc-book-btn {
+    gap: 9px;
+    background: var(--svc-blue);
+    color: #ffffff;
+    border: 1px solid var(--svc-blue);
+}
+
+.svc-book-btn:hover {
+    background: #0e7192;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.svc-hero {
+    min-height: 365px;
+    display: flex;
+    align-items: center;
+    padding: 65px 4%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 48, 72, 0.94),
+            rgba(18, 76, 105, 0.76),
+            rgba(18, 76, 105, 0.46)
+        ),
+        url('../images/patient.jpg') center / cover no-repeat;
+}
+
+.svc-hero-content {
+    width: min(1150px, 100%);
+    margin: auto;
+    color: #ffffff;
+}
+
+.svc-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 15px;
+    color: #a9e8f5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.svc-hero h1 {
+    max-width: 650px;
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.svc-hero h1 span {
+    display: block;
+    color: #8edcf0;
+}
+
+.svc-hero p {
+    max-width: 560px;
+    margin: 0 0 24px;
+    color: #e0edf3;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.svc-explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 7px;
+    color: var(--svc-navy);
+    background: #ffffff;
+    font-size: 14px;
+    font-weight: 750;
+    transition: 0.25s ease;
+}
+
+.svc-explore-btn:hover {
+    background: #dff5fb;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.svc-section {
+    padding: 85px 4% 95px;
+    background: #f5f9fc;
+}
+
+.svc-section-heading {
+    width: min(720px, 100%);
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.svc-section-label {
+    color: var(--svc-blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.svc-section-heading h2 {
+    margin: 12px 0;
+    color: var(--svc-navy);
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.3;
+}
+
+.svc-section-heading p {
+    margin: 0;
+    color: #718493;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SERVICE CARDS
+========================================= */
+
+.svc-grid {
+    width: min(1200px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.svc-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e5edf2;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(18, 59, 93, 0.045);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.svc-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 32px rgba(18, 59, 93, 0.12);
+}
+
+.svc-card-image {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: #e6f1f6;
+}
+
+.svc-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.svc-card:hover .svc-card-image img {
+    transform: scale(1.06);
+}
+
+.svc-card-icon {
+    position: absolute;
+    right: 17px;
+    bottom: 16px;
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--svc-blue);
+    font-size: 19px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.svc-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 23px;
+}
+
+.svc-card-content h3 {
+    margin: 0 0 10px;
+    color: var(--svc-navy);
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.svc-card-content p {
+    flex: 1;
+    margin: 0 0 22px;
+    color: var(--svc-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.svc-card-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 15px;
+    border-radius: 7px;
+    background: var(--svc-light);
+    color: var(--svc-blue);
+    font-size: 13px;
+    font-weight: 750;
+    transition: 0.25s ease;
+}
+
+.svc-card-btn:hover {
+    background: var(--svc-blue);
+    color: #ffffff;
+}
+
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.svc-cta {
+    width: min(1150px, 92%);
+    min-height: 270px;
+    margin: 85px auto;
+    padding: 45px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    overflow: hidden;
+    border-radius: 16px;
+    color: #ffffff;
+    background: linear-gradient(120deg, #123b5d, #168aad);
+}
+
+.svc-cta-content {
+    max-width: 700px;
+}
+
+.svc-cta-content > span {
+    color: #b9edf6;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.svc-cta h2 {
+    margin: 12px 0;
+    color: #ffffff;
+    font-size: clamp(26px, 3.5vw, 37px);
+    line-height: 1.3;
+}
+
+.svc-cta p {
+    margin: 0 0 22px;
+    color: #e1eef4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.svc-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 7px;
+    background: #ffffff;
+    color: var(--svc-navy);
+    font-size: 14px;
+    font-weight: 750;
+    transition: 0.25s ease;
+}
+
+.svc-cta-btn:hover {
+    background: #ddf3fa;
+    transform: translateY(-3px);
+}
+
+.svc-cta-icon {
+    padding-right: 20px;
+    color: rgba(255, 255, 255, 0.18);
+    font-size: 125px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.svc-footer {
+    padding: 55px 4% 0;
+    background: #102f49;
+    color: #ffffff;
+}
+
+.svc-footer-content {
+    width: min(1150px, 100%);
+    margin: auto;
+    padding-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.4fr;
+    gap: 45px;
+}
+
+.svc-footer-brand .svc-logo {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.svc-footer-brand p {
+    max-width: 300px;
+    color: #b9cbd7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.svc-footer-column h3 {
+    margin: 6px 0 18px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.svc-footer-column > a,
+.svc-footer-column > p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 0 13px;
+    color: #bacbd6;
+    font-size: 13px;
+    line-height: 1.7;
+    transition: color 0.2s ease;
+}
+
+.svc-footer-column > a:hover {
+    color: #8edcf0;
+}
+
+.svc-footer-column i {
+    margin-top: 4px;
+    color: #8edcf0;
+}
+
+.svc-footer-bottom {
+    padding: 19px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    text-align: center;
+    color: #b4c3cd;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .svc-navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    .svc-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .svc-navbar {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .svc-nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .svc-nav-links a {
+        font-size: 12px;
+    }
+
+    .svc-nav-actions {
+        justify-content: center;
+    }
+
+    .svc-hero {
+        min-height: 340px;
+        padding: 55px 6%;
+    }
+
+    .svc-hero h1 {
+        font-size: 37px;
+    }
+
+    .svc-hero p {
+        font-size: 14px;
+    }
+
+    .svc-section {
+        padding: 60px 5%;
+    }
+
+    .svc-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .svc-card-image {
+        height: 220px;
+    }
+
+    .svc-cta {
+        margin: 55px auto;
+        padding: 35px 25px;
+    }
+
+    .svc-cta-icon {
+        display: none;
+    }
+
+    .svc-footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}

@@ -1,0 +1,310 @@
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image: url('../images/Tooth.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 60px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1677a8;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #1677a8;
+}
+
+.nav-links .book-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #1677a8;
+    color: white;
+    border-radius: 8px;
+}
+
+.nav-links .book-btn:hover {
+    background-color: #105b80;
+    color: white;
+}
+
+
+/* ========================================
+   NAVIGATION BUTTONS
+======================================== */
+
+.nav-links .home,
+.nav-links .contact,
+.nav-links .service,
+.nav-links .about {
+    padding: 10px 20px;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ========================================
+   LOGIN CONTAINER
+======================================== */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+}
+
+
+/* ========================================
+   LOGIN CARD
+======================================== */
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    color: white;
+}
+
+.login-card h1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.login-card .subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 32px;
+    text-align: left;
+}
+
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+.input-group {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 16px 48px 16px 18px;
+
+    font-size: 15px;
+    color: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1.2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.input-group a {
+    color: aqua;
+}
+
+
+/* ========================================
+   LOGIN BUTTON
+======================================== */
+
+.loginBtn {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+
+    font-size: 16px;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.loginBtn:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+/* ========================================
+   LOGIN HEADING
+======================================== */
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .navbar {
+        padding: 18px 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-links .home,
+    .nav-links .contact,
+    .nav-links .service,
+    .nav-links .about {
+        padding: 8px 12px;
+    }
+
+    .nav-links .book-btn {
+        padding: 9px 13px;
+    }
+
+    .login-container {
+        min-height: auto;
+        padding: 35px 15px;
+    }
+
+    .login-card {
+        max-width: 100%;
+        padding: 28px 22px;
+    }
+
+    .login-card h1 {
+        font-size: 30px;
+    }
+
+    .login-card .subtitle {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .input-group input {
+        padding: 14px 15px;
+        font-size: 14px;
+    }
+
+}

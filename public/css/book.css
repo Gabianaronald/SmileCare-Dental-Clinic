@@ -1,0 +1,460 @@
+
+/* =========================================
+   SMILECARE BOOKING PAGE
+========================================= */
+
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+
+    background-image: url('../images/Tooth.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 78px;
+    padding: 12px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO */
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.navbar .logo img {
+    display: block;
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-links li {
+    list-style: none;
+    flex-shrink: 0;
+}
+
+.navbar .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 15px;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: 0.25s ease;
+}
+
+.navbar .nav-links a:hover {
+    background: #168aad;
+    border-color: #168aad;
+    color: white;
+}
+
+/* BOOK BUTTON */
+
+.navbar .nav-links .book-btn {
+    background: #168aad;
+    border-color: #168aad;
+    color: white;
+    font-weight: 700;
+}
+
+.navbar .nav-links .book-btn:hover {
+    background: #105b80;
+}
+
+/* =========================================
+   BOOKING CONTAINER
+========================================= */
+
+.booking-container {
+    width: 100%;
+    min-height: calc(100vh - 78px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 18px;
+}
+
+.booking-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================================
+   GLASS BOOKING CARD
+========================================= */
+
+.booking-card .card-content {
+    width: 100%;
+    max-width: 470px;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    color: white;
+}
+
+/* HEADING */
+
+.booking-card h2 {
+    margin-bottom: 10px;
+
+    color: white;
+    font-size: 29px;
+    font-weight: 800;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.booking-description {
+    margin-bottom: 25px;
+
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.input-group {
+    position: relative;
+    margin-bottom: 17px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.input-group input {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 15px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 8px;
+
+    outline: none;
+
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+
+    transition: 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.input-group input:focus {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: white;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+}
+
+.input-group input[readonly] {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    cursor: default;
+}
+
+/* =========================================
+   SERVICE DROPDOWN
+========================================= */
+
+.input-group select {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 15px;
+
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 8px;
+
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.input-group select:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+
+.input-group select:invalid {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.input-group select option {
+    color: #263b4c;
+    background: white;
+}
+
+/* =========================================
+   VALIDATION MESSAGES
+========================================= */
+
+.field-error {
+    display: block;
+    margin-top: 6px;
+
+    color: #ffb4b4;
+    font-size: 12px;
+}
+
+.success-message {
+    margin-bottom: 18px;
+    padding: 13px 15px;
+
+    background: rgba(22, 101, 52, 0.85);
+    border: 1px solid rgba(185, 233, 202, 0.7);
+    border-radius: 8px;
+
+    color: white;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.error-message {
+    margin-bottom: 18px;
+    padding: 13px 15px;
+
+    background: rgba(153, 27, 27, 0.85);
+    border: 1px solid rgba(243, 195, 195, 0.7);
+    border-radius: 8px;
+
+    color: white;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.error-message p {
+    margin-top: 5px;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.bookBtn {
+    display: block;
+    width: 100%;
+
+    margin-top: 10px;
+    padding: 14px;
+
+    background: #168aad;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+
+    color: white;
+    font-size: 15px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.bookBtn:hover {
+    background: #105b80;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(22, 138, 173, 0.3);
+}
+
+.bookBtn:active {
+    transform: translateY(0);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar .nav-links {
+        justify-content: center;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 14px 12px;
+        gap: 13px;
+    }
+
+    .navbar .logo {
+        font-size: 21px;
+    }
+
+    .navbar .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .navbar .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .navbar .nav-links a {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .booking-container {
+        min-height: auto;
+        padding: 35px 15px;
+    }
+
+    .booking-card .card-content {
+        max-width: 100%;
+        padding: 25px 20px;
+    }
+
+    .booking-card h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .navbar .nav-links {
+        gap: 5px;
+    }
+
+    .navbar .nav-links a {
+        padding: 7px 8px;
+        font-size: 10px;
+    }
+
+    .booking-card .card-content {
+        padding: 22px 15px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .navbar .nav-links a,
+    .bookBtn {
+        transition: none;
+    }
+
+}

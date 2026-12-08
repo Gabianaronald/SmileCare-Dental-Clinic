@@ -1,0 +1,885 @@
+
+/* ========================================
+   SMILECARE HOMEPAGE
+======================================== */
+
+.home-page {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #173b55;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.home-page * {
+    box-sizing: border-box;
+}
+
+.home-page a {
+    text-decoration: none;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.home-page .home-hero-shell {
+    position: relative;
+    min-height: 670px;
+
+    background-image: url('../images/patient.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    isolation: isolate;
+}
+
+/* Dark overlay over existing hero background */
+
+.home-page .home-hero-shell::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 35, 57, 0.88),
+        rgba(8, 48, 75, 0.65),
+        rgba(8, 48, 75, 0.28)
+    );
+    z-index: -1;
+}
+
+.home-page .home-navbar {
+    width: min(1200px, 92%);
+    min-height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.home-page .home-logo,
+.home-page .home-footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.home-page .home-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.home-page .home-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-page .home-nav-links a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.home-page .home-nav-links a:hover,
+.home-page .home-nav-links a.active {
+    color: #a8e5f4;
+}
+
+.home-page .home-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-page .home-nav-actions form {
+    margin: 0;
+}
+
+.home-page .home-user-name {
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.home-page .home-login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 7px;
+    background: transparent;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.home-page .home-login-btn:hover {
+    background: #ffffff;
+    color: #123b5d;
+}
+
+.home-page .home-book-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 19px;
+    background: #168aad;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 650;
+    transition: 0.25s ease;
+}
+
+.home-page .home-book-btn:hover {
+    background: #0e7192;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.home-page .home-hero {
+    width: min(1200px, 92%);
+    min-height: 575px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.home-page .home-hero-content {
+    max-width: 700px;
+    color: #ffffff;
+}
+
+.home-page .home-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 22px;
+    color: #b5edfa;
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+}
+
+.home-page .home-hero h1 {
+    margin: 0 0 20px;
+    font-size: clamp(40px, 5.2vw, 65px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+}
+
+.home-page .home-hero h1 span {
+    display: block;
+    color: #8edcf0;
+}
+
+.home-page .home-hero-content > p {
+    max-width: 570px;
+    margin: 0 0 30px;
+    color: #e3eef4;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.home-page .home-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.home-page .home-primary-btn,
+.home-page .home-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 23px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.home-page .home-primary-btn {
+    color: #ffffff;
+    background: #168aad;
+}
+
+.home-page .home-primary-btn:hover {
+    background: #08718e;
+    transform: translateY(-3px);
+}
+
+.home-page .home-secondary-btn {
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.home-page .home-secondary-btn:hover {
+    background: #ffffff;
+    color: #123b5d;
+}
+
+.home-page .home-hero-note {
+    margin-top: 32px;
+    color: #d7e7ef;
+    font-size: 13px;
+}
+
+.home-page .home-hero-note i {
+    color: #8edcf0;
+    margin-right: 8px;
+}
+
+
+/* ========================================
+   SHARED SECTION HEADING
+======================================== */
+
+.home-page .home-section-heading {
+    max-width: 730px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.home-page .home-section-label {
+    color: #168aad;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.home-page .home-section-heading h2 {
+    margin: 12px 0;
+    color: #123b5d;
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+.home-page .home-section-heading h2 span {
+    color: #168aad;
+}
+
+.home-page .home-section-heading > p {
+    margin: 0;
+    color: #687d8b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ABOUT / MISSION / VISION
+======================================== */
+
+.home-page .home-about-section {
+    padding: 90px 4%;
+    background: #ffffff;
+}
+
+.home-page .home-purpose-grid {
+    width: min(1000px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.home-page .home-purpose-card {
+    padding: 35px;
+    background: #f1f8fb;
+    border: 1px solid #e2eff4;
+    border-radius: 13px;
+    transition: 0.3s ease;
+}
+
+.home-page .home-purpose-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(24, 85, 112, 0.09);
+}
+
+.home-page .home-icon {
+    width: 53px;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    background: #d8f0f7;
+    color: #168aad;
+    font-size: 22px;
+}
+
+.home-page .home-purpose-card h3 {
+    margin: 0 0 12px;
+    color: #123b5d;
+    font-size: 22px;
+}
+
+.home-page .home-purpose-card p {
+    margin: 0;
+    color: #657987;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   WHY CHOOSE US
+======================================== */
+
+.home-page .home-why-section {
+    padding: 90px 4%;
+    background: #f4f9fc;
+}
+
+.home-page .home-feature-grid {
+    width: min(1150px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.home-page .home-feature-card {
+    padding: 34px 27px;
+    background: #ffffff;
+    border: 1px solid #e6eef2;
+    border-radius: 13px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.home-page .home-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(20, 74, 100, 0.10);
+}
+
+.home-page .home-feature-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 21px;
+    border-radius: 50%;
+    background: #e2f5fa;
+    color: #168aad;
+    font-size: 25px;
+}
+
+.home-page .home-feature-card h3 {
+    margin: 0 0 12px;
+    color: #123b5d;
+    font-size: 18px;
+}
+
+.home-page .home-feature-card p {
+    margin: 0;
+    color: #6a7d89;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   CALL TO ACTION
+======================================== */
+
+.home-page .home-cta-section {
+    width: min(1150px, 92%);
+    min-height: 280px;
+    margin: 90px auto;
+    padding: 48px 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    overflow: hidden;
+    border-radius: 17px;
+    background: linear-gradient(120deg, #123b5d, #168aad);
+    color: #ffffff;
+}
+
+.home-page .home-cta-content {
+    max-width: 680px;
+}
+
+.home-page .home-cta-section .home-section-label {
+    color: #b9edf6;
+}
+
+.home-page .home-cta-section h2 {
+    margin: 12px 0;
+    font-size: clamp(27px, 4vw, 39px);
+    line-height: 1.25;
+}
+
+.home-page .home-cta-section p {
+    margin: 0 0 23px;
+    color: #e2f0f5;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.home-page .home-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 21px;
+    background: #ffffff;
+    border-radius: 7px;
+    color: #123b5d;
+    font-size: 14px;
+    font-weight: 750;
+    transition: 0.25s ease;
+}
+
+.home-page .home-cta-btn:hover {
+    background: #dff5fb;
+    transform: translateY(-3px);
+}
+
+.home-page .home-cta-icon {
+    color: rgba(255, 255, 255, 0.19);
+    font-size: 130px;
+    margin-right: 20px;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.home-page .home-footer {
+    padding: 65px 4% 0;
+    background: #102f49;
+    color: #ffffff;
+}
+
+.home-page .home-footer-grid {
+    width: min(1200px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.4fr 1fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.home-page .home-footer-logo {
+    margin-bottom: 18px;
+    font-size: 23px;
+}
+
+.home-page .home-footer-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.home-page .home-footer-brand > p {
+    max-width: 270px;
+    margin: 0;
+    color: #b9cbd7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.home-page .home-social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 23px;
+}
+
+.home-page .home-social-links a {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    transition: 0.25s ease;
+}
+
+.home-page .home-social-links a:hover {
+    background: #168aad;
+    transform: translateY(-3px);
+}
+
+.home-page .home-footer-column h3 {
+    margin: 8px 0 21px;
+    font-size: 16px;
+}
+
+.home-page .home-footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-page .home-footer-column li {
+    margin-bottom: 12px;
+}
+
+.home-page .home-footer-column li a,
+.home-page .home-footer-column p,
+.home-page .home-footer-column p a {
+    color: #b9cbd7;
+    font-size: 13px;
+    line-height: 1.8;
+    transition: 0.2s ease;
+}
+
+.home-page .home-footer-column a:hover {
+    color: #8edcf0;
+}
+
+.home-page .home-footer-column p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 0 13px;
+}
+
+.home-page .home-footer-column p i {
+    margin-top: 5px;
+    color: #8edcf0;
+}
+
+.home-page .home-footer-column .home-footer-hours {
+    padding-left: 24px;
+    margin-top: -10px;
+}
+
+
+/* ========================================
+   EDUCATIONAL PROJECT DISCLAIMER
+======================================== */
+
+.home-page .home-footer-disclaimer {
+    width: min(850px, 100%);
+    margin: 0 auto 25px;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+}
+
+.home-page .disclaimer-icon {
+    flex-shrink: 0;
+    padding-top: 2px;
+
+    color: #8edcf0;
+    font-size: 19px;
+}
+
+.home-page .disclaimer-content h4 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.home-page .disclaimer-content p {
+    margin: 0;
+    color: #b9cbd7;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
+.home-page .home-footer-bottom {
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    text-align: center;
+}
+
+.home-page .home-footer-bottom p {
+    margin: 0;
+    color: #aebfca;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .home-page .home-navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    .home-page .home-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+
+    .home-page .home-hero-shell {
+        min-height: auto;
+    }
+
+    .home-page .home-navbar {
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .home-page .home-nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .home-page .home-nav-links a {
+        font-size: 12px;
+    }
+
+    .home-page .home-nav-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-page .home-hero {
+        min-height: 490px;
+        padding: 65px 0;
+    }
+
+    .home-page .home-hero h1 {
+        font-size: 42px;
+    }
+
+    .home-page .home-hero-content > p {
+        font-size: 14px;
+    }
+
+    .home-page .home-hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home-page .home-primary-btn,
+    .home-page .home-secondary-btn {
+        width: 100%;
+    }
+
+    .home-page .home-about-section,
+    .home-page .home-why-section {
+        padding: 65px 5%;
+    }
+
+    .home-page .home-purpose-grid,
+    .home-page .home-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .home-purpose-card,
+    .home-page .home-feature-card {
+        padding: 28px 23px;
+    }
+
+    .home-page .home-cta-section {
+        margin: 60px auto;
+        padding: 35px 25px;
+    }
+
+    .home-page .home-cta-icon {
+        display: none;
+    }
+
+    .home-page .home-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .home-page .home-footer {
+        padding-top: 45px;
+    }
+
+}
+
+
+/* ========================================
+   ADDITIONAL RESPONSIVE IMPROVEMENTS
+======================================== */
+
+/* Prevent horizontal scrolling */
+
+.home-page {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.home-page img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Tablet improvements */
+
+@media (max-width: 1000px) {
+
+    .home-page .home-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-page .home-cta-section {
+        padding: 40px;
+    }
+
+}
+
+
+/* Mobile improvements */
+
+@media (max-width: 650px) {
+
+    .home-page .home-navbar {
+        width: 92%;
+    }
+
+    .home-page .home-logo {
+        font-size: 21px;
+    }
+
+    .home-page .home-logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .home-page .home-hero {
+        width: 90%;
+    }
+
+    .home-page .home-hero h1 {
+        font-size: clamp(32px, 9vw, 42px);
+        letter-spacing: -1px;
+    }
+
+    .home-page .home-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .home-page .home-nav-actions {
+        width: 100%;
+    }
+
+    .home-page .home-nav-actions > * {
+        max-width: 100%;
+    }
+
+    .home-page .home-cta-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home-page .home-cta-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Educational disclaimer on mobile */
+
+    .home-page .home-footer-disclaimer {
+        margin: 0 auto 20px;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .home-page .disclaimer-content p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ========================================
+   VERY SMALL PHONES
+======================================== */
+
+@media (max-width: 380px) {
+
+    .home-page .home-nav-links {
+        gap: 12px;
+    }
+
+    .home-page .home-nav-links a {
+        font-size: 11px;
+    }
+
+    .home-page .home-hero h1 {
+        font-size: 32px;
+    }
+
+    .home-page .home-purpose-card,
+    .home-page .home-feature-card {
+        padding: 23px 18px;
+    }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-page *,
+    .home-page *::before,
+    .home-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
